@@ -224,7 +224,7 @@ export const productionProjects: Project[] = [
     tech: ["Next.js", "React", "Vercel"],
     highlight:
       "Shipped and in use by the store and its customers — guest browsing, customer accounts, and admin catalog tools in one app.",
-    demoUrl: "https://supplement-market-snowy.vercel.app/",
+    demoUrl: "https://bronxvillenaturalmarket.com/",
     linkLabel: "Live site",
     badge: "Live",
   },
