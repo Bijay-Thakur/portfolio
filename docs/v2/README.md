@@ -1,6 +1,6 @@
 # Portfolio V2 redesign review
 
-The redesigned world is the landing page at `/` (and remains available at `/v2`). The original plain portfolio is preserved at `/classic`; both read portfolio content from `data/portfolio.ts`. The `v2` branch was merged into local `main`. Nothing has been pushed or deployed.
+V1 (the scrollable portfolio) is now the default at `/`, also available at `/v1` and the legacy `/classic` route. V2 (the 3D world) is available at `/v2`. Both use `data/portfolio.ts` for content.
 
 ## Preview
 
@@ -10,7 +10,7 @@ npm run build
 npm run start -- -p 3002
 ```
 
-Open http://localhost:3002/ on this computer. The permanent Skip link opens http://localhost:3002/classic. A private remote preview has not been created; the local build has not been deployed.
+Open http://localhost:3002/ for V1 or http://localhost:3002/v2 for the game. The Skip link returns to V1 at `/`. A private remote preview has not been created; the local build has not been deployed.
 
 ## What changed
 
@@ -20,7 +20,7 @@ Open http://localhost:3002/ on this computer. The permanent Skip link opens http
 - The fixed 60 Hz simulation has a continuous route boundary, cliff/landmark/tree collision, coast, brake, reverse, speed sensitive steering and checkpoint recovery. Keyboard and touch inputs retain independent holds and clear on release, cancel, blur, and hidden tab.
 - Optional procedural audio has engine, rolling/braking feedback, a quiet wind bed, parking and menu cues. It starts from a user gesture, starts muted on every visit, has a stored volume setting and fades while hidden or in panels. No audio files or third party sound assets are used.
 
-## Verification on October 12, 2026
+## Historical verification on October 12, 2026 (before the route switch)
 
 - `npm run build` and `npm run test:v2` passed. Eight focused tests cover route continuity, a complete simulated lap, all six reachable parking turnouts, parking eligibility, driving response, collision, respawn and independent input release.
 - Headless Chromium with software WebGL loaded the production landing page at 1440×900, 390×844 and 844×390. Review captures are in [review](./review/): desktop intro, chase, moving, map and content; phone portrait intro and chase; phone landscape chase; and the preserved classic landing page.

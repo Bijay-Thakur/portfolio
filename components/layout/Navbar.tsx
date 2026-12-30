@@ -58,7 +58,7 @@ export default function Navbar() {
         </a>
 
         {/* Desktop nav */}
-        <nav className="hidden lg:flex items-center gap-6">
+        <nav className="hidden lg:flex items-center gap-3 xl:gap-6">
           {navLinks.map((link) => {
             const isActive = activeHref === link.href;
             return (
@@ -84,6 +84,7 @@ export default function Navbar() {
 
         {/* Desktop icons */}
         <div className="hidden lg:flex items-center gap-3">
+          <a href="/v2" className="clay-btn-ghost shrink-0 whitespace-nowrap px-3 py-2 text-xs font-bold" aria-label="Open V2 interactive game portfolio">V2 Game</a>
           <a href={siteConfig.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub"
             className="clay-icon h-9 w-9 transition-transform hover:-translate-y-0.5">
             <GithubIcon width={16} height={16} />
@@ -99,10 +100,13 @@ export default function Navbar() {
         </div>
 
         {/* Mobile toggle */}
-        <button className="clay-icon h-10 w-10 lg:hidden"
-          onClick={() => setMenuOpen(v => !v)} aria-label="Toggle menu">
-          {menuOpen ? <X size={18} /> : <Menu size={18} />}
-        </button>
+        <div className="flex items-center gap-3 lg:hidden">
+          <a href="/v2" className="clay-btn-ghost shrink-0 whitespace-nowrap px-3 py-2 text-xs font-bold" aria-label="Open V2 interactive game portfolio">V2 Game</a>
+          <button className="clay-icon h-10 w-10"
+            onClick={() => setMenuOpen(v => !v)} aria-label="Toggle menu" aria-expanded={menuOpen}>
+            {menuOpen ? <X size={18} /> : <Menu size={18} />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile drawer */}

@@ -24,7 +24,7 @@ export default function ScrollProgress() {
     };
   }, []);
 
-  if (pathname === "/" || pathname === "/v2") return null;
+  if (pathname === "/v2") return null;
 
   return (
     <div

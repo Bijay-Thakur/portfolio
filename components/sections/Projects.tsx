@@ -94,11 +94,11 @@ export default function Projects() {
       <motion.div {...sectionAnim} className="mb-10">
         <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-snow mb-3">Production Projects</h2>
         <p className="text-muted text-sm max-w-xl">
-          Live products and sites with real users — Bronxville Natural Market, WebX Nepal, and CVWN Nepal.
+          Live websites for WebX Nepal and CVWN Nepal.
         </p>
       </motion.div>
 
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 sm:gap-5 mb-20 md:mb-24">
+      <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 mb-20 md:mb-24">
         {productionProjects.map((p, i) => <ProjectCard key={p.slug} project={p} index={i} />)}
       </div>
 

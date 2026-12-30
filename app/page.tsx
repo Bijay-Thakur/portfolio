@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import PortfolioGame from "@/components/v2/PortfolioGame";
-import "./v2/world.css";
+import ScrollablePortfolio from "@/components/layout/ScrollablePortfolio";
 
 export const metadata: Metadata = {
-  title: "Bijay Thakur | Interactive Portfolio",
-  description: "Explore Bijay Thakur's work in a playable 3D world, or skip to the classic portfolio.",
+  title: "Bijay Thakur | AI Engineer — Portfolio V1",
+  description: "Bijay Thakur's portfolio: AI projects, experience, education, skills, and contact details.",
 };
 
-export default function HomePage() {
-  return <PortfolioGame />;
+export default function PortfolioPage() {
+  return <ScrollablePortfolio />;
 }

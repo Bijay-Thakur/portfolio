@@ -1,4 +1,4 @@
 import { redirect } from "next/navigation";
 export default function ContactPage() {
-  redirect("/classic#contact");
+  redirect("/#contact");
 }

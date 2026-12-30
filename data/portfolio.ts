@@ -216,19 +216,6 @@ export const aiProjects: Project[] = [
 
 export const productionProjects: Project[] = [
   {
-    slug: "bronxville-natural-market",
-    title: "Bronxville Natural Market",
-    category: "Live product / E-commerce",
-    summary:
-      "Storefront for Bronxville Natural Market, a neighborhood shop for vitamins and natural supplements in Bronxville, NY. Visitors search the catalog, add items to a cart, and choose store pickup or local delivery. Customers manage an account; staff use admin tools for the catalog and the store.",
-    tech: ["Next.js", "React", "Vercel"],
-    highlight:
-      "Shipped and in use by the store and its customers — guest browsing, customer accounts, and admin catalog tools in one app.",
-    demoUrl: "https://bronxvillenaturalmarket.com/",
-    linkLabel: "Live site",
-    badge: "Live",
-  },
-  {
     slug: "webx-nepal",
     title: "WebX Nepal",
     category: "Live agency site",
